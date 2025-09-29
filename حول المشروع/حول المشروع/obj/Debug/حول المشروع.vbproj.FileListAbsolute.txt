@@ -1,0 +1,11 @@
+c:\users\maas2\onedrive\المستندات\visual studio 2015\Projects\حول المشروع\حول المشروع\bin\Debug\حول المشروع.exe.config
+c:\users\maas2\onedrive\المستندات\visual studio 2015\Projects\حول المشروع\حول المشروع\bin\Debug\حول المشروع.exe
+c:\users\maas2\onedrive\المستندات\visual studio 2015\Projects\حول المشروع\حول المشروع\bin\Debug\حول المشروع.pdb
+c:\users\maas2\onedrive\المستندات\visual studio 2015\Projects\حول المشروع\حول المشروع\bin\Debug\حول المشروع.xml
+c:\users\maas2\onedrive\المستندات\visual studio 2015\Projects\حول المشروع\حول المشروع\obj\Debug\حول المشروع.vbprojResolveAssemblyReference.cache
+c:\users\maas2\onedrive\المستندات\visual studio 2015\Projects\حول المشروع\حول المشروع\obj\Debug\حول_المشروع.Form1.resources
+c:\users\maas2\onedrive\المستندات\visual studio 2015\Projects\حول المشروع\حول المشروع\obj\Debug\حول_المشروع.Resources.resources
+c:\users\maas2\onedrive\المستندات\visual studio 2015\Projects\حول المشروع\حول المشروع\obj\Debug\حول المشروع.vbproj.GenerateResource.Cache
+c:\users\maas2\onedrive\المستندات\visual studio 2015\Projects\حول المشروع\حول المشروع\obj\Debug\حول المشروع.exe
+c:\users\maas2\onedrive\المستندات\visual studio 2015\Projects\حول المشروع\حول المشروع\obj\Debug\حول المشروع.xml
+c:\users\maas2\onedrive\المستندات\visual studio 2015\Projects\حول المشروع\حول المشروع\obj\Debug\حول المشروع.pdb
